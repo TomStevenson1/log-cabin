@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 35 35% 93%;
+  --foreground: 25 8% 17%;
+  --card: 35 42% 96%;
+  --card-foreground: 25 8% 17%;
+  --primary: 120 28% 29%;
+  --primary-foreground: 40 30% 97%;
+  --secondary: 23 28% 28%;
+  --secondary-foreground: 35 42% 96%;
+  --muted: 35 25% 88%;
+  --muted-foreground: 26 10% 36%;
+  --accent: 31 22% 84%;
+  --accent-foreground: 26 15% 20%;
+  --border: 30 16% 78%;
+}
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+  background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.6), transparent 45%);
+}
+
+h1,h2,h3,h4 {
+  @apply font-serif tracking-tight;
+}
+
+.prose-warm p {
+  @apply text-muted-foreground leading-relaxed;
+}
